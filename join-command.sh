@@ -1,0 +1,1 @@
+kubeadm join 10.0.4.219:6443 --token xhudjj.ypnt05eudsm29fgz --discovery-token-ca-cert-hash sha256:2d35ea90b8b45e5c4b0af40b7ced849f24e46ddb7c70f3bc8267cc6157e90db2 
